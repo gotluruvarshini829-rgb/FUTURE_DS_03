@@ -85,7 +85,7 @@ The dashboard helps identify key factors influencing conversions and provides ac
 
 📷 Dashboard Preview
 
-![Dashboard](Dashboard[3}.png)
+[Dashboard](Dashboard[3}.png)
 
 ---
 
